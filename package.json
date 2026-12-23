@@ -11,7 +11,7 @@
     "compression": "^1.8.2",
     "core-js": "^3.4.4",
     "mitt": "^3.0.1",
-    "postcss-selector-parser": "^7.1.7",
+    "postcss-selector-parser": "^7.2.1",
     "source-map-js": "^1.2.2",
     "vue": "^3.3.0"
   },
